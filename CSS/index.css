@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu+Mono&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -6,20 +7,23 @@
 }
 
 body {
-    background-color: rgb(180, 180, 180);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
 }
 
 nav {
-    font-size: 1.2vw;
-    background-color: rgb(230, 230, 230);
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
     height: 60px;
     display: flex;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 nav ul {
     height: 100%;
     display: flex;
-    width: 570px; /* 100 100 250 100px (ul li)*/
+    /* width: 570px; 100 100 250 100px (ul li) */
 }
 
 nav ul li {
@@ -33,9 +37,11 @@ nav ul li a {
     color: black;
     text-decoration: none;
 }
+
 .namelist {
     width: 250px;
 }
+
 .namelist2 {
     width: 130px;
 }
@@ -49,133 +55,140 @@ nav ul li a {
     width: 30px;
     position: absolute;
     top: 15px;
-    left: 53px;
+    left: 50px;
 }
 
 .searchBox {
-    font-size: 22px;
-    width: 40vw;
+    font-size: 18px;
+    width: 400px;
     padding-left: 55px;
     height: 45px;
     margin-top: 5px;
     margin-bottom: 20px;
     margin-right: 20px;
     margin-left: 40px;
-    border-radius: 5px;
-    border: 2px solid rgb(100, 0, 207);
+    border-radius: 25px;
+    border: 2px solid rgba(102, 126, 234, 0.3);
+    background: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
 }
 
 .searchButton {
     height: 45px;
-    width: 6vw;
+    width: 100px;
     margin-top: 7px;
-    border: 2px solid rgb(100, 0, 207);
-    border-radius: 6px;
+    border: none;
+    border-radius: 25px;
     position: absolute;
-
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
+
 .searchButton p {
-    font-size: 1.1rem;
+    font-size: 16px;
 }
 
 #theme {
-    border: 0px;
-    border-radius: 10px;
+    border: none;
+    border-radius: 25px;
     height: 35px;
-    margin-top: 1vw;
-    margin-left: 2vw;
+    margin-top: 10px;
+    margin-left: 20px;
     width: 150px;
-    font-size: 1rem;
-    background-color: white;
+    font-size: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 #theme:hover {
-    background-color: rgb(225, 225, 225);
-    outline: 2px solid rgba(113, 0, 200, 0.415);
-    box-shadow: 0 0 8px rgb(212, 0, 212);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
 }
-
 
 .searchBox::placeholder {
     color: var(--placeholder-color, inherit);
 }
 
 .searchBox:hover {
-    box-shadow: 0px 0px 8px rgb(53, 105, 236);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+    border-color: rgba(102, 126, 234, 0.5);
 }
 
 .searchButton:hover {
-    box-shadow: 0px 0px 8px rgb(53, 105, 236);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+    transform: translateY(-2px);
 }
 
 .containers {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     justify-content: center;
 }
 
 .container {
-    margin-top: 50px;
-    height: 35vw;
-    width: 30vw;
-    background-color: white;
-    border-radius: 2%;
+    min-width: 350px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
     text-align: center;
     display: flex;
     flex-direction: column;
-    font-size: 1.2vw;
+    font-size: 1.5rem;
     position: relative;
-    margin-right: 3vw;
     overflow: hidden;
+    transition: all 0.3s ease;
+    margin: 50px 30px;
+    overflow:auto;
+
 }
 
 .box1 {
-    box-shadow: 0px 0px 20px rgb(195, 49, 252);
+    box-shadow: 0 10px 40px rgba(102, 126, 234, 0.2);
 }
 
 .box2 {
-    box-shadow: 0px 0px 20px rgb(53, 105, 236);
+    box-shadow: 0 10px 40px rgba(118, 75, 162, 0.2);
 }
 
 .container h1 {
-    margin-top: 2vh;
+    margin-top: 20px;
     color: rgb(57, 55, 55);
-    font-size: 7vw;
+    font-size: 48px;
 }
 
 .country-details {
-    margin-top: 1vw;
-    line-height: 1.9em;
+    margin-top: 20px;
+    line-height: 1.6;
     font-weight: bolder;
     color: rgb(64, 0, 93);
 }
 
 .info {
-    margin-top: 5vw;
-    color: rgb(0, 0, 0);
+    color: white;
     font-weight: bolder;
-    height: 40%;
+    height: 120px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgb(109, 83, 255);
-    box-shadow: 0px 0px 40px rgba(0, 148, 247, 0.587);
-    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    transition: all 0.3s ease;
+    font-size: 14px;
 }
 
 .info:hover {
-    box-shadow: 0px 0px 20px rgb(195, 49, 252);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
 }
 
 .map img {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    border-radius: 2%;
-    height: 70%;
     width: 100%;
-    box-shadow: 0px 0px 20px rgb(53, 105, 236);
+    box-shadow: 0 10px 30px rgba(118, 75, 162, 0.2);
+    object-fit: contain;
 }
 
 .map a {
@@ -183,28 +196,33 @@ nav ul li a {
 }
 
 .template {
-    height: 20vw;
+    height: 200px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .template-text {
-    background-color: rgba(139, 30, 240, 0.656);
-    width: 16vw;
-    height: 2vw;
-    padding-top: 15px;
-    border-radius: 10px;
-    box-shadow: 0px 0px 20px rgb(119, 32, 250);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    width: 200px;
+    height: 40px;
+    padding-top: 10px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
     font-style: italic;
+    transition: all 0.3s ease;
+    font-size: 14px;
 }
 
 .template-text:hover {
-    box-shadow: 0px 0px 20px rgb(53, 105, 236);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(102, 126, 234, 0.4);
 }
 
 nav ul li:hover {
-    border: 1px solid rgb(245, 0, 253);
-    box-shadow: 0px 0px 3px rgb(53, 105, 236);
-    border-radius: 3px;
+    outline: 1px solid rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+    border-radius: 8px;
+    background: rgba(102, 126, 234, 0.1);
 }

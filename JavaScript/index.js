@@ -71,52 +71,52 @@ function eventListeners() {
 
     theme.addEventListener('click', () => { // Theme button EventListener..........
         if (theme_text.innerHTML == "Apply Dark Theme") {
-            theme_box.style.background = "rgb(113, 119, 131)";
+            theme_box.style.background = "rgb(30, 30, 30)";
             theme_text.style.color = "white";
             theme_text.innerHTML = "Apply Light Theme";
-            document.body.style.background = "rgb(40, 39, 39)"; // All dark theme properties.
+            document.body.style.background = "linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)"; // Dark theme gradient
             document.body.style.transition = "background 0.3s ease-in-out";
-            whiteBox.style.background = "rgb(39, 39, 39)";
-            whiteBox2.style.background = "rgb(39, 39, 39)";
+            whiteBox.style.background = "rgba(30, 30, 30, 0.95)";
+            whiteBox2.style.background = "rgba(30, 30, 30, 0.95)";
             p.style.color = "white";
             h.style.color = "white";
             wm.style.color = "white";
             searchBox.style.color = "white";
             template_text.style.color = "white";
-            searchBox.style.background = "rgb(81, 81, 81)";
-            searchBox.style.borderColor = "rgba(0, 149, 182, 0.824) ";
-            searchButton.style.background = "rgb(81, 81, 81)";
-            searchButton.style.borderColor = "rgba(0, 149, 182, 0.824) ";
+            searchBox.style.background = "rgba(50, 50, 50, 0.9)";
+            searchBox.style.borderColor = "rgba(102, 126, 234, 0.5)";
+            searchButton.style.background = "rgba(50, 50, 50, 0.9)";
+            searchButton.style.borderColor = "rgba(102, 126, 234, 0.5)";
             searchButton.firstElementChild.style.color = "white";
-            nav.style.background = "rgb(54, 53, 53)";
+            nav.style.background = "rgba(30, 30, 30, 0.95)";
             nav.style.transition = "background 0.4s ease-in-out";
             nav_textArr.forEach((element) => {
                 element.style.color = "white";
             });
-            inputBox.style.setProperty('--placeholder-color', 'rgba(233, 233, 233, 0.462)');
+            inputBox.style.setProperty('--placeholder-color', 'rgba(255, 255, 255, 0.6)');
         }
         else {
-            theme_text.style.color = "black";
+            theme_text.style.color = "white";
             theme_text.innerHTML = "Apply Dark Theme";
-            theme_box.style.background = "white";
-            document.body.style.background = "rgb(180, 180, 180)"; // All light theme properties.
-            whiteBox.style.background = "white";
-            whiteBox2.style.background = "white";
+            theme_box.style.background = "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+            document.body.style.background = "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"; // Light theme gradient
+            whiteBox.style.background = "rgba(255, 255, 255, 0.95)";
+            whiteBox2.style.background = "rgba(255, 255, 255, 0.95)";
             p.style.color = "rgb(64, 0, 93)";
             h.style.color = "rgb(57, 55, 55)";
-            wm.style.color = "black";
+            wm.style.color = "white";
             searchBox.style.color = "black";
-            template_text.style.color = "rgb(64, 0, 93)";
-            searchBox.style.background = "white";
-            searchBox.style.borderColor = "rgb(100, 0, 207)";
-            searchButton.style.background = "white";
-            searchButton.style.borderColor = "rgb(100, 0, 207)";
-            searchButton.firstElementChild.style.color = "black";
-            nav.style.background = "rgb(230, 230, 230)";
+            template_text.style.color = "white";
+            searchBox.style.background = "rgba(255, 255, 255, 0.9)";
+            searchBox.style.borderColor = "rgba(102, 126, 234, 0.3)";
+            searchButton.style.background = "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+            searchButton.style.borderColor = "transparent";
+            searchButton.firstElementChild.style.color = "white";
+            nav.style.background = "rgba(255, 255, 255, 0.95)";
             nav_textArr.forEach((element) => {
                 element.style.color = "black";
             });
-            inputBox.style.setProperty('--placeholder-color', 'grey');
+            inputBox.style.setProperty('--placeholder-color', 'rgba(0, 0, 0, 0.6)');
         }
     });
 }
